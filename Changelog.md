@@ -1,4 +1,4 @@
-Welcome to the VARpedia wiki!
+Welcome to the VARpedia wiki! Below you can find a dated list of changes to VARpedia.
 ## 24/09/19
 * Added search functionality so the result will appear in the text area. User can select any part and preview using Festival.
 * Also added some error handling. e.g User does not type in anything or no result is found.
