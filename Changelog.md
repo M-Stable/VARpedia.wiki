@@ -130,5 +130,13 @@ Welcome to the VARpedia wiki! Below you can find a dated list of changes to VARp
 * Fix create button disabling at wrong time
 * Refactor code
 * Removed outdated screenshots
-* 
+* Changed music options
+* Updated readme
+* Removed time slider from preview player
+* Reset images on new creation 
 ## 28/10/19
+* Update user manual and credits
+* Add new lines correctly to credits scene
+* Fixed quotation marks breaking audio saving
+* Updated readme
+* Changed referenced fxml file paths
